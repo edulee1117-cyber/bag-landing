@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>단단 가방 공방</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">단단<span>가방 공방</span></a>
+  <div class="links"><a href="#shop">컬렉션</a><a href="#size">용량 비교</a><a href="#craft">만드는 과정</a><a href="#faq">자주 묻는 질문</a></div>
+  <button class="btn cartbtn" id="cartOpen" aria-label="장바구니 열기">장바구니 <b id="cnt">0</b></button>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+  <div class="htop">
+    <div>
+      <h1>매일 드는 가방은<br>단단해야 하니까</h1>
+      <p>베지터블 가죽과 두꺼운 캔버스를 손바느질로 이어 만든 가방. 서울 성수동 공방에서 한 땀씩 만들어 보내드립니다.</p>
+      <div class="acts"><a class="btn hot" href="#shop">컬렉션 보기</a><a class="btn ghost" href="#size">내게 맞는 크기 찾기</a></div>
+    </div>
+    <div class="facts">
+      <div><b>3년</b><span>무상 수선</span></div>
+      <div><b>5만원↑</b><span>무료 배송</span></div>
+      <div><b>14일</b><span>교환·반품</span></div>
+    </div>
+  </div>
+  <div class="shelf" aria-label="선반 위에 놓인 토트백, 크로스백, 백팩, 클러치 그림"><svg id="scene" role="img"></svg></div>
+</div></header>
+
+<section class="band" id="shop"><div class="wrap">
+  <div class="sechead">
+    <div><h2>이번 시즌 컬렉션</h2><p>색을 눌러 바꿔 보고, 마음에 드는 가방을 장바구니에 담아 보세요.</p></div>
+    <div class="filters" id="filters"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">상품명·가격·주소·연락처는 랜딩 페이지 예시용 샘플입니다.</p>
+</div></section>
+
+<section class="band cap" id="size"><div class="wrap capg">
+  <div>
+    <h2>노트북부터 립밤까지, 용량으로 고르기</h2>
+    <p style="color:var(--soft)">리터(L)는 가방에 쌀을 가득 채웠을 때의 부피입니다. 막대를 눌러 무엇이 들어가는지 확인하세요.</p>
+    <ul class="fits" id="fits"></ul>
+  </div>
+  <div class="bars" id="bars"></div>
+</div></section>
+
+<section class="band" id="craft"><div class="wrap">
+  <div class="sechead"><div><h2>가방 하나에 들어가는 세 번의 손길</h2><p>공장 대신 공방에서, 기계 박음질 대신 두 바늘 새들 스티치로 만듭니다.</p></div></div>
+  <div class="steps">
+    <div class="step"><svg viewBox="0 0 240 150" aria-hidden="true"><path d="M40 40 Q70 20 120 30 Q180 18 205 45 Q215 90 195 120 Q130 135 60 125 Q30 95 40 40Z" fill="#c0793a"/><path d="M40 40 Q70 20 120 30 Q180 18 205 45 Q160 40 120 48 Q70 55 40 40Z" fill="#d99659"/><path d="M60 125 Q130 135 195 120 Q200 110 195 100 Q130 118 60 112Z" fill="#9c5a24"/></svg><div><h3>가죽 고르기</h3><p>이탈리아 토스카나산 베지터블 가죽만 씁니다. 쓸수록 짙어지고 윤이 납니다.</p></div></div>
+    <div class="step"><svg viewBox="0 0 240 150" aria-hidden="true"><rect x="30" y="45" width="180" height="60" rx="10" fill="#c0793a"/><rect x="30" y="85" width="180" height="20" rx="6" fill="#9c5a24"/><path d="M45 70 H195" stroke="#fff3e0" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M168 20 L130 120" stroke="#2340d8" stroke-width="5" stroke-linecap="round"/><circle cx="168" cy="20" r="6" fill="none" stroke="#2340d8" stroke-width="3"/></svg><div><h3>손바느질</h3><p>왁스 먹인 실로 한 땀에 두 바늘을 교차시켜, 한 곳이 끊겨도 풀리지 않습니다.</p></div></div>
+    <div class="step"><svg viewBox="0 0 240 150" aria-hidden="true"><rect x="70" y="40" width="100" height="80" rx="12" fill="#c0793a"/><rect x="140" y="40" width="30" height="80" rx="10" fill="#9c5a24"/><path d="M95 40 Q120 5 145 40" fill="none" stroke="#7a4317" stroke-width="7"/><circle cx="195" cy="60" r="26" fill="#ff5a36"/><path d="M183 60 l9 9 l16 -18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3>마감과 검수</h3><p>모서리를 세 번 사포질하고 밀랍으로 마감한 뒤, 공방장이 직접 확인하고 보냅니다.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band join"><div class="wrap joing">
+  <div><h2>새 가방 소식을 먼저 받아 보세요</h2><p>한정 수량 컬러가 나오면 가장 먼저 알려 드립니다. 한 달에 한 번만 보냅니다.</p></div>
+  <form id="join" novalidate>
+    <label for="email">이메일 주소</label>
+    <input id="email" type="email" placeholder="name@example.com" autocomplete="email">
+    <button class="btn hot" type="submit">소식 받기</button>
+    <p id="msg" aria-live="polite"></p>
+  </form>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap faq">
+  <h2>자주 묻는 질문</h2>
+  <div>
+    <details open><summary>주문하면 언제 받을 수 있나요?</summary><p>재고 상품은 평일 오후 2시 이전 주문 시 당일 출고되어 보통 1~2일 안에 도착합니다. 주문 제작 컬러는 7~10일이 걸립니다.</p></details>
+    <details><summary>가죽이 비를 맞으면 어떡하나요?</summary><p>마른 천으로 물기를 눌러 닦고 그늘에서 말려 주세요. 드라이어나 직사광선은 가죽을 갈라지게 합니다.</p></details>
+    <details><summary>무상 수선은 어디까지 되나요?</summary><p>구매 후 3년 동안 실밥 풀림, 손잡이 고정 불량, 지퍼 고장을 무료로 고쳐 드립니다. 왕복 택배비만 부담해 주세요.</p></details>
+    <details><summary>교환·반품은 어떻게 하나요?</summary><p>받은 날로부터 14일 안에, 사용하지 않은 상태라면 교환·반품할 수 있습니다. 이니셜 각인 상품은 제외됩니다.</p></details>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div class="foot">
+    <div><h3>단단 가방 공방</h3><p>오래 드는 가방을 천천히 만듭니다.</p></div>
+    <div><h3>공방</h3><p>서울 성동구 성수이로 00</p><p>화–토 11:00–19:00</p></div>
+    <div><h3>문의</h3><p>02-555-0123</p><p>hello@dandan.example</p></div>
+    <div><h3>쇼핑</h3><p><a href="#shop">컬렉션</a></p><p><a href="#size">용량 비교</a></p><p><a href="#faq">배송·반품</a></p></div>
+  </div>
+  <p class="copy">© 2026 단단 가방 공방 · 샘플 랜딩 페이지</p>
+</div></footer>
+
+<aside class="drawer" id="drawer" aria-label="장바구니">
+  <div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-size:26px">장바구니</h2><button class="x" id="cartClose" aria-label="닫기">✕</button></div>
+  <ul id="items"></ul>
+  <div class="tot"><span>합계</span><span id="sum">0원</span></div>
+  <p class="note" style="margin:0" id="ship"></p>
+  <button class="btn hot" id="checkout">주문하기</button>
+  <p class="note" style="margin:0" id="cmsg" aria-live="polite"></p>
+</aside>
+
+<script src="script.js" defer></script>
+</body>
+</html>
